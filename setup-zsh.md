@@ -25,6 +25,13 @@ export PATH="$HOME/.brew/bin:$HOME/.brew/sbin:$PATH"
 
 ### Install deps
 
+#### Install LLVM dependency (approx: 1h-2h)
+```sh
+HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install llvm
+```
+
+#### Install core utils
+
 ```sh
 brew install coreutils curl git reattach-to-user-namespace asdf tmux bat neovim fd
 ```
@@ -38,7 +45,7 @@ brew install --cask font-terminess-ttf-nerd-font font-hack-nerd-font
 #### Install others
 
 ```sh
-brew install tig bat entr mkcert ripgrep the_silver_searcher nss eza tmux
+brew install tig entr mkcert ripgrep the_silver_searcher nss eza gh fzf 
 mkcert -install
 ```
 
