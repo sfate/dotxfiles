@@ -49,6 +49,10 @@ brew install tig entr mkcert ripgrep the_silver_searcher nss eza gh fzf
 mkcert -install
 ```
 
+```sh
+brew install colima docker kind kubectl
+```
+
 #### Setup new ssh key
 
 ```sh
